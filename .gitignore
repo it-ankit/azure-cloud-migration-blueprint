@@ -1,0 +1,9 @@
+.env
+.env.*
+*.log
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+.DS_Store
+Thumbs.db
